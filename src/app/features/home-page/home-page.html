@@ -77,6 +77,36 @@
       </div>
     </section>
 
-    <h2 class="bottom-title">Новости и акции</h2>
-  </main>
-</div>
+    <!-- Секция новостей Шинтоп на Tailwind CSS -->
+<section class="mt-16">
+  <h2 class="text-3xl font-extrabold text-gray-900 tracking-tight mb-8">Новости и акции</h2>
+  
+  <!-- Сетка: 1 колонка на мобильных, 3 колонки на компьютерах -->
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+    
+    <!-- Цикл *ngFor перебирает новости из сервиса -->
+    <div *ngFor="let news of newsList" class="bg-gray-50 border border-gray-200 rounded-[24px] p-6 flex flex-col justify-between hover:shadow-md transition-shadow duration-200 cursor-pointer">
+      <div>
+        <!-- Красный бэдж акции (выводится только если он указан в сервисе) -->
+        <span *ngIf="news.badge" class="inline-block bg-red-600 text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md mb-4">
+          {{ news.badge }}
+        </span>
+        
+        <h3 class="text-base font-bold text-gray-900 mb-2 line-clamp-2">
+          {{ news.title }}
+        </h3>
+        
+        <p class="text-sm text-gray-600 leading-relaxed mb-6">
+          {{ news.description }}
+        </p>
+      </div>
+      
+      <!-- Дата в самом низу карточки -->
+      <span class="text-xs font-medium text-gray-400">
+        {{ news.date }}
+      </span>
+    </div>
+
+  </div>
+</section>
+
