@@ -6,7 +6,13 @@ import { definePreset } from '@primeuix/themes';
 import { providePrimeNG } from 'primeng/config';
 
 
-const ShintopBrandPreset = definePreset(Aura, {}) // --- TODO: тут переопределить primary, secondary, surface цвета 
+const ShintopBrandPreset = definePreset(Aura, {
+  semantic: {
+    primary: {
+      color: '#e31e24',
+    }
+  }
+}) // --- TODO: тут переопределить primary, secondary, surface цвета 
 
 export const appConfig: ApplicationConfig = {
   providers: [
