@@ -1,128 +1,9 @@
-/* Применяем шрифт Inter ко всему контейнеру */
 .shintop-shop-container {
     background-color: #ffffff;
     min-height: 100vh;
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, Arial, sans-serif;
     color: #1e1e1e;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-}
-
-/* Шапка сайта */
-.main-header {
-    padding: 12px 60px;
-    background-color: #ffffff;
-}
-
-.header-top {
-    display: flex;
-    justify-content: space-between;
-    font-size: 11px;
-    font-weight: 500;
-    margin-bottom: 14px;
-}
-
-.header-top a {
-    color: #888888;
-    text-decoration: none;
-    margin-right: 25px;
-    transition: color 0.15s;
-}
-
-.header-top a:hover {
-    color: #e31e24;
-}
-
-.phone-link {
-    font-weight: 700;
-    color: #1e1e1e !important;
-}
-
-.header-main {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 30px;
-}
-
-.logo-area {
-    display: flex;
-    align-items: center;
-}
-
-.brand-logo {
-    font-size: 34px;
-    font-weight: 900; /* Максимально жирный для логотипа */
-    color: #e31e24;
-    letter-spacing: -1.5px;
-}
-
-.catalog-btn {
-    background-color: #e31e24;
-    color: #ffffff;
-    border: none;
-    padding: 10px 20px;
-    font-size: 13px;
-    font-weight: 700;
-    border-radius: 6px;
-    margin-left: 20px;
-    cursor: pointer;
-    font-family: 'Inter', sans-serif;
-}
-
-.search-bar {
-    flex-grow: 1;
-    max-width: 650px;
-    display: flex;
-    position: relative;
-}
-
-.search-bar input {
-    width: 100%;
-    padding: 14px 60px 14px 20px;
-    border: 1px solid #e2e6ea;
-    border-radius: 8px;
-    background-color: #f6f7f9;
-    font-size: 14px;
-    font-family: 'Inter', sans-serif;
-    outline: none;
-    color: #212529;
-}
-
-.search-bar input::placeholder {
-    color: #888888;
-}
-
-.search-btn {
-    position: absolute;
-    right: 6px;
-    top: 6px;
-    bottom: 6px;
-    background-color: #e31e24;
-    color: white;
-    border: none;
-    width: 44px;
-    border-radius: 6px;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.user-actions {
-    display: flex;
-    gap: 25px;
-    font-size: 12px;
-    font-weight: 500;
-    color: #444444;
-}
-
-.action-item {
-    cursor: pointer;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 4px;
 }
 
 /* Контентная область */
@@ -290,7 +171,6 @@
     font-weight: 700;
     cursor: pointer;
     margin-top: auto;
-    font-family: 'Inter', sans-serif;
     transition: background-color 0.15s;
 }
 
@@ -349,7 +229,6 @@
     border: 1px solid #e2e6ea;
     border-radius: 10px;
     font-size: 14px;
-    font-family: 'Inter', sans-serif;
     outline: none;
     color: #111111;
 }
@@ -394,7 +273,6 @@
     font-size: 15px;
     font-weight: 700;
     cursor: pointer;
-    font-family: 'Inter', sans-serif;
     transition: background-color 0.15s;
 }
 
