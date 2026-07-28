@@ -1,7 +1,6 @@
 import { Injectable } from '@angular/core';
 import { Observable, of } from 'rxjs';
 
-// Описываем интерфейс новости
 export interface ShintopNews {
   id: number;
   title: string;
@@ -14,7 +13,6 @@ export interface ShintopNews {
   providedIn: 'root'
 })
 export class NewsService {
-  // Явно указываем массив типов ShintopNews[] для наших данных
   private mockNews: ShintopNews[] = [
     {
       id: 1,
@@ -38,7 +36,6 @@ export class NewsService {
     }
   ];
 
-  // Явно прописываем, что метод возвращает поток с массивом новостей Observable<ShintopNews[]>
   getNews(): Observable<ShintopNews[]> {
     return of(this.mockNews);
   }
