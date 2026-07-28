@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
-// Исправили путь: теперь импорт идет из соседней папки news-line внутри home-page
-import { NewsLineComponent } from './news-line/news-line';
+// Поднимаемся на уровень вверх в папку features и заходим в изолированную фичу news
+import { NewsLineComponent } from '../news/news-line/news-line';
 
 @Component({
   selector: 'app-home-page',
